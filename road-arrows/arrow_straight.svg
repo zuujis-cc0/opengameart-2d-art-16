@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN"
+              "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1.77778in" height="8in"
+     viewBox="0 0 128 576">
+  <path id="arrow_straight"
+        fill="none" stroke="black" stroke-width="1"
+        d="M 85.88,553.82
+           C 85.88,553.82 70.39,234.85 70.39,234.85
+             70.39,234.85 96.78,234.94 96.78,234.94
+             96.78,234.94 64.00,25.69 64.00,25.69
+             64.00,25.69 31.09,234.64 31.09,234.64
+             31.09,234.64 57.73,234.94 57.73,234.94
+             57.73,234.94 43.69,553.75 43.69,553.75
+             43.69,553.75 85.88,553.82 85.88,553.82 Z" />
+</svg>

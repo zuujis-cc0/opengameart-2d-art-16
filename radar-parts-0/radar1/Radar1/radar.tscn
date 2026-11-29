@@ -1,0 +1,61 @@
+[gd_scene load_steps=9 format=2]
+
+[ext_resource path="res://anim_self_start.gd" type="Script" id=1]
+[ext_resource path="res://radar.gd" type="Script" id=2]
+[ext_resource path="res://dlip_01.png" type="Texture" id=3]
+[ext_resource path="res://radar1_top.png" type="Texture" id=4]
+[ext_resource path="res://radar1_base.png" type="Texture" id=5]
+[ext_resource path="res://circle_05.png" type="Texture" id=6]
+
+[sub_resource type="CanvasItemMaterial" id=1]
+blend_mode = 1
+
+[sub_resource type="Animation" id=2]
+resource_name = "nav_light"
+length = 5.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath(".:self_modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 2.5, 5 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 0, 0, 1 ), Color( 1, 0, 0, 0 ), Color( 1, 0, 0, 1 ) ]
+}
+
+[node name="radar" type="Node2D"]
+script = ExtResource( 2 )
+__meta__ = {
+"_edit_group_": true
+}
+spd = 3.79845
+
+[node name="radar1_base" type="Sprite" parent="."]
+texture = ExtResource( 5 )
+
+[node name="radar1_top" type="Sprite" parent="."]
+rotation = 8776.85
+texture = ExtResource( 4 )
+
+[node name="strobe_red5" type="Sprite" parent="radar1_top"]
+self_modulate = Color( 1, 0, 0, 0.637837 )
+material = SubResource( 1 )
+position = Vector2( -11.5085, 11.7637 )
+scale = Vector2( 0.1, 0.1 )
+texture = ExtResource( 6 )
+
+[node name="dlip_01" type="Sprite" parent="radar1_top/strobe_red5"]
+self_modulate = Color( 1, 0, 0, 1 )
+show_behind_parent = true
+scale = Vector2( 0.5, 0.5 )
+texture = ExtResource( 3 )
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="radar1_top/strobe_red5"]
+playback_speed = 12.1
+anims/nav_light = SubResource( 2 )
+script = ExtResource( 1 )
+speed = 7.2

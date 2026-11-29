@@ -1,0 +1,476 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   inkscape:version="1.0"
+   version="1"
+   id="svg2"
+   height="4000"
+   width="1920">
+   
+  <title>Polyomino</title>
+  <desc>game</desc>
+  <defs>
+  
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Polyomino - 01</dc:title>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Roberto Mocci</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:rights>
+          <cc:Agent>
+            <dc:title>public domain</dc:title>
+          </cc:Agent>
+        </dc:rights>
+        <dc:coverage>avreference</dc:coverage>
+        <cc:license
+           rdf:resource="http://creativecommons.org/publicdomain/zero/1.0/" />
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/publicdomain/zero/1.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+  
+  
+<g
+     transform="translate(0,2356.6378)"
+     id="layer1"
+     inkscape:groupmode="layer"
+     inkscape:label="Layer 1">
+	 
+<symbol id="0001">
+<title>Monomino</title>		 
+    <path
+       d="m 40,-2314.6377 h 48 v 48 H 40 Z"
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6725" />
+</symbol>	   
+	   
+<symbol id="0002">
+<title>Domino</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 140 42 L 140 90 L 188 90 L 188 42 L 140 42 z M 140 94 L 140 142 L 188 142 L 188 94 L 140 94 z "
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6729" />
+</symbol>
+	   
+<symbol id="0003">
+<title>Tromino - A</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 240 42 L 240 90 L 288 90 L 288 42 L 240 42 z M 240 94 L 240 142 L 288 142 L 288 94 L 240 94 z M 240 146 L 240 194 L 288 194 L 288 146 L 240 146 z "
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6735" />
+</symbol>
+	   
+<symbol id="0004">
+<title>Tromino - B</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 340 42 L 340 90 L 388 90 L 388 42 L 340 42 z M 340 94 L 340 142 L 388 142 L 388 94 L 340 94 z M 392 94 L 392 142 L 440 142 L 440 94 L 392 94 z "
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6743" />
+</symbol>
+	   
+<symbol id="0005">
+<title>Tetromino - A</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 500 42 L 500 90 L 548 90 L 548 42 L 500 42 z M 500 94 L 500 142 L 548 142 L 548 94 L 500 94 z M 500 146 L 500 194 L 548 194 L 548 146 L 500 146 z M 552 146 L 552 194 L 600 194 L 600 146 L 552 146 z "
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6771" />
+</symbol>
+	   
+<symbol id="0006">
+<title>Tetromino - B</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 650 42 L 650 90 L 698 90 L 698 42 L 650 42 z M 702 42 L 702 90 L 750 90 L 750 42 L 702 42 z M 754 42 L 754 90 L 802 90 L 802 42 L 754 42 z M 806 42 L 806 90 L 854 90 L 854 42 L 806 42 z "
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6751" />
+</symbol>
+	   
+<symbol id="0007">
+<title>Tetromino - C</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 900 42 L 900 90 L 948 90 L 948 42 L 900 42 z M 952 42 L 952 90 L 1000 90 L 1000 42 L 952 42 z M 900 94 L 900 142 L 948 142 L 948 94 L 900 94 z M 952 94 L 952 142 L 1000 142 L 1000 94 L 952 94 z "
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6761" />
+</symbol>
+	   
+<symbol id="0008">
+<title>Tetromino - D</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 1050 42 L 1050 90 L 1098 90 L 1098 42 L 1050 42 z M 1102 42 L 1102 90 L 1150 90 L 1150 42 L 1102 42 z M 1154 42 L 1154 90 L 1202 90 L 1202 42 L 1154 42 z M 1102 94 L 1102 142 L 1150 142 L 1150 94 L 1102 94 z "
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6791" />
+</symbol>
+	   
+<symbol id="0009">
+<title>Tetromino - E</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 1260 42 L 1260 90 L 1308 90 L 1308 42 L 1260 42 z M 1260 94 L 1260 142 L 1308 142 L 1308 94 L 1260 94 z M 1312 94 L 1312 142 L 1360 142 L 1360 94 L 1312 94 z M 1312 146 L 1312 194 L 1360 194 L 1360 146 L 1312 146 z "
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6781" />
+</symbol>
+	   
+<symbol id="0010">
+<title>Pentomino - A</title>		   
+    <path
+       d="m 1472,-2314.6378 v 48 h 48 v -48 z m -52,52 v 48 h 48 v -48 z m 52,0 v 48 h 48 v -48 z m 0,52 v 48 h 48 v -48 z m 0,52 v 48 h 48 v -48 z"
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6921" />
+</symbol>
+	   
+<symbol id="0011">
+<title>Pentomino - B</title>		   
+    <path
+       d="m 1684,-2314.6378 v 48 h 48 v -48 z m -52,52 v 48 h 48 v -48 z m 52,0 v 48 h 48 v -48 z m -104,52 v 48 h 48 v -48 z m 52,0 v 48 h 48 v -48 z"
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6897" />
+</symbol>
+	   
+<symbol id="0012">
+<title>Pentomino - C</title>		   
+    <path
+       d="m 1790,-2314.6378 v 48 h 48 v -48 z m 0,52 v 48 h 48 v -48 z m 0,52 v 48 h 48 v -48 z m 0,52 v 48 h 48 v -48 z m 0,52 v 48 h 48 v -48 z"
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6801" />
+</symbol>
+	   
+<symbol id="0013">
+<title>Pentomino - D</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 92 328 L 92 376 L 140 376 L 140 328 L 92 328 z M 40 380 L 40 428 L 88 428 L 88 380 L 40 380 z M 92 380 L 92 428 L 140 428 L 140 380 L 92 380 z M 144 380 L 144 428 L 192 428 L 192 380 L 144 380 z M 92 432 L 92 480 L 140 480 L 140 432 L 92 432 z "
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6909" />
+</symbol>
+	 
+<symbol id="0014">
+<title>Pentomino - E</title>		 
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 292 328 L 292 376 L 340 376 L 340 328 L 292 328 z M 344 328 L 344 376 L 392 376 L 392 328 L 344 328 z M 240 380 L 240 428 L 288 428 L 288 380 L 240 380 z M 292 380 L 292 428 L 340 428 L 340 380 L 292 380 z M 292 432 L 292 480 L 340 480 L 340 432 L 292 432 z "
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6813" />
+</symbol>
+	   
+<symbol id="0015">
+<title>Pentomino - F</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 440 328 L 440 376 L 488 376 L 488 328 L 440 328 z M 440 380 L 440 428 L 488 428 L 488 380 L 440 380 z M 440 432 L 440 480 L 488 480 L 488 432 L 440 432 z M 440 484 L 440 532 L 488 532 L 488 484 L 440 484 z M 492 484 L 492 532 L 540 532 L 540 484 L 492 484 z "
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6825" />
+</symbol>
+	   
+<symbol id="0016">
+<title>Pentomino - G</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 590 328 L 590 376 L 638 376 L 638 328 L 590 328 z M 642 328 L 642 376 L 690 376 L 690 328 L 642 328 z M 590 380 L 590 428 L 638 428 L 638 380 L 590 380 z M 642 380 L 642 428 L 690 428 L 690 380 L 642 380 z M 642 432 L 642 480 L 690 480 L 690 432 L 642 432 z "
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6837" />
+</symbol>
+	   
+<symbol id="0017">
+<title>Pentomino - H</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 802 328 L 802 376 L 850 376 L 850 328 L 802 328 z M 802 380 L 802 428 L 850 428 L 850 380 L 802 380 z M 750 432 L 750 480 L 798 480 L 798 432 L 750 432 z M 802 432 L 802 480 L 850 480 L 850 432 L 802 432 z M 750 484 L 750 532 L 798 532 L 798 484 L 750 484 z "
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6849" />
+</symbol>
+	   
+<symbol id="0018">
+<title>Pentomino - I</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 900 328 L 900 376 L 948 376 L 948 328 L 900 328 z M 952 328 L 952 376 L 1000 376 L 1000 328 L 952 328 z M 1004 328 L 1004 376 L 1052 376 L 1052 328 L 1004 328 z M 952 380 L 952 428 L 1000 428 L 1000 380 L 952 380 z M 952 432 L 952 480 L 1000 480 L 1000 432 L 952 432 z "
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6861" />
+</symbol>
+	   
+<symbol id="0019">
+<title>Pentomino - J</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 1100 328 L 1100 376 L 1148 376 L 1148 328 L 1100 328 z M 1204 328 L 1204 376 L 1252 376 L 1252 328 L 1204 328 z M 1100 380 L 1100 428 L 1148 428 L 1148 380 L 1100 380 z M 1152 380 L 1152 428 L 1200 428 L 1200 380 L 1152 380 z M 1204 380 L 1204 428 L 1252 428 L 1252 380 L 1204 380 z "
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6873" />
+</symbol>
+	   
+<symbol id="0020">
+<title>Pentomino - K</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 1300 328 L 1300 376 L 1348 376 L 1348 328 L 1300 328 z M 1300 380 L 1300 428 L 1348 428 L 1348 380 L 1300 380 z M 1300 432 L 1300 480 L 1348 480 L 1348 432 L 1300 432 z M 1352 432 L 1352 480 L 1400 480 L 1400 432 L 1352 432 z M 1404 432 L 1404 480 L 1452 480 L 1452 432 L 1404 432 z "
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6885" />
+</symbol>
+	   
+<symbol id="0021">
+<title>Pentomino - L</title>		   
+    <path
+       d="m 1552,-2028.6378 v 48 h 48 v -48 z m 52,0 v 48 h 48 v -48 z m -52,52 v 48 h 48 v -48 z m -52,52 v 48 h 48 v -48 z m 52,0 v 48 h 48 v -48 z"
+       style="fill:#040404;fill-opacity:1;stroke:none"
+       id="rect6933" />
+</symbol>
+	   
+<symbol id="0022">
+<title>Monomino - Color</title>		   
+    <path
+       d="m 40,-1744.6377 h 48 v 48 H 40 Z"
+       style="fill:#333333;fill-opacity:1;stroke:none"
+       id="rect232" />
+</symbol>
+	   
+<symbol id="0023">
+<title>Domino - Color</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 140 612 L 140 660 L 188 660 L 188 612 L 140 612 z M 140 664 L 140 712 L 188 712 L 188 664 L 140 664 z "
+       style="fill:#999999;fill-opacity:1;stroke:none"
+       id="rect234" />
+</symbol>
+	   
+<symbol id="0024">
+<title>Tromino - A - Color</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 240 612 L 240 660 L 288 660 L 288 612 L 240 612 z M 240 664 L 240 712 L 288 712 L 288 664 L 240 664 z M 240 716 L 240 764 L 288 764 L 288 716 L 240 716 z "
+       style="fill:#cccccc;fill-opacity:1;stroke:none"
+       id="rect240" />
+</symbol>
+
+<symbol id="0025">
+<title>Tromino - B - Color</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 340 612 L 340 660 L 388 660 L 388 612 L 340 612 z M 340 664 L 340 712 L 388 712 L 388 664 L 340 664 z M 392 664 L 392 712 L 440 712 L 440 664 L 392 664 z "
+       style="fill:#666666;fill-opacity:1;stroke:none"
+       id="rect248" />
+</symbol>
+	   
+<symbol id="0026">
+<title>Tetromino - A - Color</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 500 612 L 500 660 L 548 660 L 548 612 L 500 612 z M 500 664 L 500 712 L 548 712 L 548 664 L 500 664 z M 500 716 L 500 764 L 548 764 L 548 716 L 500 716 z M 552 716 L 552 764 L 600 764 L 600 716 L 552 716 z "
+       style="fill:#3399cc;fill-opacity:1;stroke:none"
+       id="rect276" />
+</symbol>
+	   
+<symbol id="0027">
+<title>Tetromino - B - Color</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 650 612 L 650 660 L 698 660 L 698 612 L 650 612 z M 702 612 L 702 660 L 750 660 L 750 612 L 702 612 z M 754 612 L 754 660 L 802 660 L 802 612 L 754 612 z M 806 612 L 806 660 L 854 660 L 854 612 L 806 612 z "
+       style="fill:#99cc33;fill-opacity:1;stroke:none"
+       id="rect256" />
+</symbol>
+	   
+<symbol id="0028">
+<title>Tetromino - C - Color</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 900 612 L 900 660 L 948 660 L 948 612 L 900 612 z M 952 612 L 952 660 L 1000 660 L 1000 612 L 952 612 z M 900 664 L 900 712 L 948 712 L 948 664 L 900 664 z M 952 664 L 952 712 L 1000 712 L 1000 664 L 952 664 z "
+       style="fill:#cc9999;fill-opacity:1;stroke:none"
+       id="rect266" />
+</symbol>
+	   
+<symbol id="0029">
+<title>Tetromino - D - Color</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 1050 612 L 1050 660 L 1098 660 L 1098 612 L 1050 612 z M 1102 612 L 1102 660 L 1150 660 L 1150 612 L 1102 612 z M 1154 612 L 1154 660 L 1202 660 L 1202 612 L 1154 612 z M 1102 664 L 1102 712 L 1150 712 L 1150 664 L 1102 664 z "
+       style="fill:#cc3399;fill-opacity:1;stroke:none"
+       id="rect286" />
+</symbol>
+	   
+<symbol id="0030">
+<title>Tetromino - E - Color</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 1260 612 L 1260 660 L 1308 660 L 1308 612 L 1260 612 z M 1260 664 L 1260 712 L 1308 712 L 1308 664 L 1260 664 z M 1312 664 L 1312 712 L 1360 712 L 1360 664 L 1312 664 z M 1312 716 L 1312 764 L 1360 764 L 1360 716 L 1312 716 z "
+       style="fill:#9999cc;fill-opacity:1;stroke:none"
+       id="rect1653" />
+</symbol>
+	   
+<symbol id="0031">
+<title>Pentomino - A - Color</title>		   
+    <path
+       d="m 1472,-1744.6378 v 48 h 48 v -48 z m -52,52 v 48 h 48 v -48 z m 52,0 v 48 h 48 v -48 z m 0,52 v 48 h 48 v -48 z m 0,52 v 48 h 48 v -48 z"
+       style="fill:#33ff33;fill-opacity:1;stroke:none"
+       id="rect416" />
+</symbol>
+	   
+<symbol id="0032">
+<title>Pentomino - B - Color</title>		   
+    <path
+       d="m 1684,-1744.6378 v 48 h 48 v -48 z m -52,52 v 48 h 48 v -48 z m 52,0 v 48 h 48 v -48 z m -104,52 v 48 h 48 v -48 z m 52,0 v 48 h 48 v -48 z"
+       style="fill:#336633;fill-opacity:1;stroke:none"
+       id="rect392" />
+</symbol>
+	   
+<symbol id="0033">
+<title>Pentomino - C - Color</title>		   
+    <path
+       d="m 1790,-1744.6378 v 48 h 48 v -48 z m 0,52 v 48 h 48 v -48 z m 0,52 v 48 h 48 v -48 z m 0,52 v 48 h 48 v -48 z m 0,52 v 48 h 48 v -48 z"
+       style="fill:#333366;fill-opacity:1;stroke:none"
+       id="rect296" />
+</symbol>
+	   
+<symbol id="0034">
+<title>Pentomino - D - Color</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 92 898 L 92 946 L 140 946 L 140 898 L 92 898 z M 40 950 L 40 998 L 88 998 L 88 950 L 40 950 z M 92 950 L 92 998 L 140 998 L 140 950 L 92 950 z M 144 950 L 144 998 L 192 998 L 192 950 L 144 950 z M 92 1002 L 92 1050 L 140 1050 L 140 1002 L 92 1002 z "
+       style="fill:#333399;fill-opacity:1;stroke:none"
+       id="rect404" />
+</symbol>
+	   
+<symbol id="0035">
+<title>Pentomino - E - Color</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 292 898 L 292 946 L 340 946 L 340 898 L 292 898 z M 344 898 L 344 946 L 392 946 L 392 898 L 344 898 z M 240 950 L 240 998 L 288 998 L 288 950 L 240 950 z M 292 950 L 292 998 L 340 998 L 340 950 L 292 950 z M 292 1002 L 292 1050 L 340 1050 L 340 1002 L 292 1002 z "
+       style="fill:#993333;fill-opacity:1;stroke:none"
+       id="rect308" />
+</symbol>
+	   
+<symbol id="0036">
+<title>Pentomino - F - Color</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 440 898 L 440 946 L 488 946 L 488 898 L 440 898 z M 440 950 L 440 998 L 488 998 L 488 950 L 440 950 z M 440 1002 L 440 1050 L 488 1050 L 488 1002 L 440 1002 z M 440 1054 L 440 1102 L 488 1102 L 488 1054 L 440 1054 z M 492 1054 L 492 1102 L 540 1102 L 540 1054 L 492 1054 z "
+       style="fill:#ff3333;fill-opacity:1;stroke:none"
+       id="rect320" />
+</symbol>
+	   
+<symbol id="0037">
+<title>Pentomino - G - Color</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 590 898 L 590 946 L 638 946 L 638 898 L 590 898 z M 642 898 L 642 946 L 690 946 L 690 898 L 642 898 z M 590 950 L 590 998 L 638 998 L 638 950 L 590 950 z M 642 950 L 642 998 L 690 998 L 690 950 L 642 950 z M 642 1002 L 642 1050 L 690 1050 L 690 1002 L 642 1002 z "
+       style="fill:#33cc33;fill-opacity:1;stroke:none"
+       id="rect332" />
+</symbol>
+	   
+<symbol id="0038">
+<title>Pentomino - H - Color</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 802 898 L 802 946 L 850 946 L 850 898 L 802 898 z M 802 950 L 802 998 L 850 998 L 850 950 L 802 950 z M 750 1002 L 750 1050 L 798 1050 L 798 1002 L 750 1002 z M 802 1002 L 802 1050 L 850 1050 L 850 1002 L 802 1002 z M 750 1054 L 750 1102 L 798 1102 L 798 1054 L 750 1054 z "
+       style="fill:#339933;fill-opacity:1;stroke:none"
+       id="rect344" />
+</symbol>
+	   
+<symbol id="0039">
+<title>Pentomino - I - Color</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 900 898 L 900 946 L 948 946 L 948 898 L 900 898 z M 952 898 L 952 946 L 1000 946 L 1000 898 L 952 898 z M 1004 898 L 1004 946 L 1052 946 L 1052 898 L 1004 898 z M 952 950 L 952 998 L 1000 998 L 1000 950 L 952 950 z M 952 1002 L 952 1050 L 1000 1050 L 1000 1002 L 952 1002 z "
+       style="fill:#663333;fill-opacity:1;stroke:none"
+       id="rect356" />
+</symbol>
+	   
+<symbol id="0040">
+<title>Pentomino - J - Color</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 1100 898 L 1100 946 L 1148 946 L 1148 898 L 1100 898 z M 1204 898 L 1204 946 L 1252 946 L 1252 898 L 1204 898 z M 1100 950 L 1100 998 L 1148 998 L 1148 950 L 1100 950 z M 1152 950 L 1152 998 L 1200 998 L 1200 950 L 1152 950 z M 1204 950 L 1204 998 L 1252 998 L 1252 950 L 1204 950 z "
+       style="fill:#3333cc;fill-opacity:1;stroke:none"
+       id="rect368" />
+</symbol>
+	   
+<symbol id="0041">
+<title>Pentomino - K - Color</title>		   
+    <path
+       transform="translate(0,-2356.6378)"
+       d="M 1300 898 L 1300 946 L 1348 946 L 1348 898 L 1300 898 z M 1300 950 L 1300 998 L 1348 998 L 1348 950 L 1300 950 z M 1300 1002 L 1300 1050 L 1348 1050 L 1348 1002 L 1300 1002 z M 1352 1002 L 1352 1050 L 1400 1050 L 1400 1002 L 1352 1002 z M 1404 1002 L 1404 1050 L 1452 1050 L 1452 1002 L 1404 1002 z "
+       style="fill:#cc3333;fill-opacity:1;stroke:none"
+       id="rect380" />
+</symbol>
+	   
+<symbol id="0042">
+<title>Pentomino - L - Color</title>		   
+    <path
+       d="m 1552,-1458.6378 v 48 h 48 v -48 z m 52,0 v 48 h 48 v -48 z m -52,52 v 48 h 48 v -48 z m -52,52 v 48 h 48 v -48 z m 52,0 v 48 h 48 v -48 z"
+       style="fill:#3333ff;fill-opacity:1;stroke:none"
+       id="rect428" />
+</symbol>
+	   
+</g>
+
+</defs> 
+
+<use x="40" y="3910" xlink:href="#0001"/>
+<use x="140" y="3858" xlink:href="#0002"/>
+<use x="240" y="3806" xlink:href="#0003"/>
+<use x="340" y="3858" xlink:href="#0004"/>
+<use x="500" y="3806" xlink:href="#0005"/>
+<use x="650" y="3910" xlink:href="#0006"/>
+<use x="900" y="3858" xlink:href="#0007"/>
+<use x="1050" y="3858" xlink:href="#0008"/>
+<use x="1260" y="3806" xlink:href="#0009"/>
+<use x="1420" y="3754" xlink:href="#0010"/>
+<use x="1580" y="3806" xlink:href="#0011"/>
+<use x="1790" y="3702" xlink:href="#0012"/>
+<use x="40" y="3520" xlink:href="#0013"/>
+<use x="240" y="3520" xlink:href="#0014"/>
+<use x="440" y="3468" xlink:href="#0015"/>
+<use x="590" y="3520" xlink:href="#0016"/>
+<use x="750" y="3468" xlink:href="#0017"/>
+<use x="900" y="3520" xlink:href="#0018"/>
+<use x="1100" y="3572" xlink:href="#0019"/>
+<use x="1300" y="3520" xlink:href="#0020"/>
+<use x="1500" y="3520" xlink:href="#0021"/>
+<use x="40" y="3340" xlink:href="#0022"/>
+<use x="140" y="3288" xlink:href="#0023"/>
+<use x="240" y="3236" xlink:href="#0024"/>
+<use x="340" y="3288" xlink:href="#0025"/>
+<use x="500" y="3236" xlink:href="#0026"/>
+<use x="650" y="3340" xlink:href="#0027"/>
+<use x="900" y="3288" xlink:href="#0028"/>
+<use x="1050" y="3288" xlink:href="#0029"/>
+<use x="1260" y="3236" xlink:href="#0030"/>
+<use x="1420" y="3184" xlink:href="#0031"/>
+<use x="1580" y="3236" xlink:href="#0032"/>
+<use x="1790" y="3132" xlink:href="#0033"/>
+<use x="40" y="2950" xlink:href="#0034"/>
+<use x="240" y="2950" xlink:href="#0035"/>
+<use x="440" y="2898" xlink:href="#0036"/>
+<use x="590" y="2950" xlink:href="#0037"/>
+<use x="750" y="2898" xlink:href="#0038"/>
+<use x="900" y="2950" xlink:href="#0039"/>
+<use x="1100" y="2002" xlink:href="#0040"/>
+<use x="1300" y="2950" xlink:href="#0041"/>
+<use x="1500" y="2950" xlink:href="#0042"/>
+
+</svg>

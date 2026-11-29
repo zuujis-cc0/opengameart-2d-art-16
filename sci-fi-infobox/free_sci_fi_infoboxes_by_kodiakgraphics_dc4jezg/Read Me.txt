@@ -1,0 +1,55 @@
+RESOURCES:
+Fonts
+http://www.dafont.com/search.php?q=olney Olney
+http://www.dafont.com/search.php?q=futured Futured
+http://photodune.net/item/3d-ufo/5318308?WT.ac=solid_search_thumb&WT.seg_1=solid_search_thumb&WT.z_author=mik38 Photo
+
+
+
+Introduction:
+
+No need. You see the UI is good for futuristic sci-fi games... Now that I
+stated the obvious, let's move to the more technical area, because there are
+things to know when coding this thing.
+
+Things to Know:
+
+1.Transparency - When coding the text area images you should lower the transparency in the style properties of your css file.
+In Photoshop the the opacity is 87% on the text area's second (base layer), so I recommend setting the opacity likewise.
+
+2.Outer Glow - Since the png elements get a lot bigger with Outer Glow on, I remove it when getting the image, so you
+need to add it from the css styles.
+
+---Here is a bit of help.---
+For TEXT AREAS set glow of 5pixels with rgba (0,187,190,.8);
+Fot the MAIN CONTAINER (or so called "main texture" that hold everything) get glow of 5pixels rgba (0,0,0,.55);
+SMALL TEXT glows with outer 5pixel rgb(41,88,195) - no need of alpha here, it's a 100% opacity.
+BIG HEADING TEXT glows with 13pixel rgb(41,88,195) the same...
+ALL SLIDER ELEMENTS INSIDE TEXT AREA glow with 13pixel rgb(41,88,195).
+THE REST - check them yourself bro...
+
+3. Inner Glow, just to remind you of that, check it's color and apply it in the stylesheet...
+
+4. Resizing. Now this is the crappy part, since Photoshop is idiotic when resizing I recommend, if you
+like to resize the elements to select the Anchor points from the Vector shapes of the elements and expand the
+element this way, instead of using the normal transform just to avoid quality loss...
+
+---Here is a bit of help.---
+Use the Pen tool and for this example I am going to expand a text area to make it more tall...
+I use my Pen tool and click on the Vector Layer to see the Anchor Points and select them with the mouse
+by clicking on them while holding down CTRL+SHIFT.
+[SREENSHOT - http://prntscr.com/2b2z3g]
+Now I simply hold SHIFT and press the DOWN arrow key, till I have the desired height of the main shape layer.
+[SREENSHOT - http://prntscr.com/2b2zar]
+If you notice, the second layer with the additional style hasn't been changed and for time's sake it doesn't need to, but
+I use this trick. I right click on the second layer (named "main copy") and click Copy Layer Style and then delete the layer
+named "main copy" after that I make a copy of the layer named "main" and Right click and select Paste Layer Style on it.
+Now.. With a bit of re-positioning the result can be whatever it fits you.
+[SREENSHOT - http://prntscr.com/2b30pk]
+This can be applied for all elements in this UI, that is why all of them are VECTOR.
+
+5. Images Frame - you should pay attention on the inner glow here in the inner box where the image might sit in.
+
+6. LOADING - Make the rings rotate please one cloackwise and the other counterclockwise... IT was intended for that. And if not... well It's on you head.
+
+
